@@ -15,10 +15,10 @@ class HomeView extends StatelessWidget {
         onModelReady: (model) => model.init(context),
         builder: (context, uiHelpers, model) {
           return Scaffold(
-            body: ScreenTypeLayout(
-                tablet: HomeDesktopView(model: model, uiHelpers: uiHelpers),
-                mobile: HomeMobileView(model: model, uiHelpers: uiHelpers),
-                desktop: HomeDesktopView(model: model, uiHelpers: uiHelpers)),
+            body: ScreenTypeLayout.builder(
+                tablet: (context) => HomeDesktopView(model: model, uiHelpers: uiHelpers),
+                mobile: (context) => HomeMobileView(model: model, uiHelpers: uiHelpers),
+                desktop:(context) =>  HomeDesktopView(model: model, uiHelpers: uiHelpers)),
           );
         });
   }

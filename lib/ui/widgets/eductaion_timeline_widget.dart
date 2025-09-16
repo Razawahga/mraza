@@ -44,20 +44,6 @@ class EducationDetailsTimelineWidget extends StatelessWidget {
               style: uiHelper.title!.copyWith(fontSize: 16),
             ),
             const SizedBox(height: 4),
-            RichText(
-              text: TextSpan(
-                  text: 'Percentage: ',
-                  style: uiHelper.title!
-                      .copyWith(fontSize: 14, fontWeight: FontWeight.w300),
-                  children: [
-                    TextSpan(
-                        text: '$percentage',
-                        style: uiHelper.title!.copyWith(
-                            fontSize: 14,
-                            color: uiHelper.primaryColor,
-                            fontWeight: FontWeight.bold))
-                  ]),
-            ),
             const SizedBox(height: 10)
           ],
         ),

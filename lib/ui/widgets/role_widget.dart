@@ -29,7 +29,7 @@ class Role extends StatelessWidget {
           child: Text(
             role,
             style: roleTextStyle ??
-                theme.textTheme.bodyText1!.copyWith(
+                theme.textTheme.bodyLarge!.copyWith(
                   color: const Color(0xff75809C),
                 ),
           ),

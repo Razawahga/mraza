@@ -73,11 +73,7 @@ class TrailingInfo extends StatelessWidget {
                 child: Text(
                   info ?? PersonalDetails.email,
                   textAlign: TextAlign.end,
-                  style: theme.textTheme.bodyText1!.copyWith(
-                    color: uiHelper.textPrimaryColor,
-                    letterSpacing: 3,
-                    fontWeight: FontWeight.w200,
-                  ),
+                  style: theme.textTheme.bodyLarge,
                 ),
               ),
           spacingWidget ?? const Spacer(),
@@ -99,6 +95,7 @@ class TrailingInfo extends StatelessWidget {
     );
   }
 }
+
 
 class CircularContainer extends StatelessWidget {
   const CircularContainer({

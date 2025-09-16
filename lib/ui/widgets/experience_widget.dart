@@ -51,7 +51,7 @@ class ExperienceTree extends StatelessWidget {
               style: headTitleStyle ??
                   Theme.of(context)
                       .textTheme
-                      .headline6!
+                      .titleLarge!
                       .copyWith(color: uiHelper.primaryColor),
             ),
           ),
@@ -75,7 +75,7 @@ class ExperienceTree extends StatelessWidget {
               style: tailTitleStyle ??
                   Theme.of(context)
                       .textTheme
-                      .subtitle1!
+                      .titleMedium!
                       .copyWith(color: uiHelper.primaryColor),
             ),
           ),
@@ -245,7 +245,7 @@ class LocationDateLeaf extends StatelessWidget {
               Text(
                 duration!,
                 style: durationTextStyle ??
-                    theme.textTheme.bodyText2!
+                    theme.textTheme.bodyMedium!
                         .copyWith(color: uiHelper.textPrimaryColor),
               ),
               const SizedBox(width: 4),
@@ -263,7 +263,7 @@ class LocationDateLeaf extends StatelessWidget {
               Text(
                 location!,
                 style: locationTextStyle ??
-                    theme.textTheme.bodyText2!
+                    theme.textTheme.bodyMedium!
                         .copyWith(color: uiHelper.textSecondaryColor),
               ),
               const SizedBox(width: 4),
@@ -307,14 +307,14 @@ class RoleLeaf extends StatelessWidget {
             child: Text(
               company!,
               style: companyTextStyle ??
-                  theme.textTheme.subtitle1!
+                  theme.textTheme.titleMedium!
                       .copyWith(fontSize: 18, color: uiHelper.primaryColor),
             ),
           ),
           Text(
             position!,
             style: positionTextStyle ??
-                theme.textTheme.subtitle2!.copyWith(
+                theme.textTheme.titleSmall!.copyWith(
                     fontStyle: FontStyle.italic,
                     color: uiHelper.textPrimaryColor),
           ),
@@ -343,7 +343,7 @@ class RoleLeaf extends StatelessWidget {
         Role(
           role: roles[index],
           roleTextStyle: roleTextStyle ??
-              theme.textTheme.bodyText2!
+              theme.textTheme.bodyMedium!
                   .copyWith(color: uiHelper.textSecondaryColor),
         ),
       );
@@ -385,7 +385,7 @@ class Role extends StatelessWidget {
           child: Text(
             role,
             style: roleTextStyle ??
-                theme.textTheme.bodyText1!.copyWith(
+                theme.textTheme.bodyLarge!.copyWith(
                   color: uiHelper.textPrimaryColor,
                 ),
           ),

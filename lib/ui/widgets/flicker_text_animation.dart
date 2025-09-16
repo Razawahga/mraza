@@ -92,7 +92,7 @@ class _FlickerTextAnimationState extends State<FlickerTextAnimation> {
         Text(
           isAnimating ? widget.title.value.toString() : widget.text,
           style: widget.textStyle ??
-              theme.textTheme.headline6!.copyWith(
+              theme.textTheme.titleLarge!.copyWith(
                 color: widget.color.value,
                 fontSize: widget.fontSize,
               ),

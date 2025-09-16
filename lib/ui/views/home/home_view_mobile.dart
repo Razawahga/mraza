@@ -1,4 +1,4 @@
-import 'package:carousel_slider/carousel_slider.dart';
+import 'package:carousel_slider/carousel_slider.dart' as cs;
 import 'package:flutter/material.dart';
 import 'package:flutter_neumorphic/flutter_neumorphic.dart';
 import '../../../app/configs.dart';
@@ -27,8 +27,6 @@ class HomeMobileView extends StatelessWidget {
             Row(
               mainAxisAlignment: MainAxisAlignment.spaceBetween,
               children: [
-                Image.asset('assets/images/sk_logo.png',
-                    height: 40, width: 40, color: uiHelpers!.textPrimaryColor),
                 IconWrrapper(
                   margin: const EdgeInsets.all(0),
                   color: uiHelpers!.primaryColor,
@@ -53,7 +51,7 @@ class HomeMobileView extends StatelessWidget {
               style: uiHelpers!.headline,
             ),
             Text(
-              'Shashi Kumar',
+              'Muhammad Raza Wahga',
               style: uiHelpers!.headline,
             ),
             const SizedBox(
@@ -61,8 +59,8 @@ class HomeMobileView extends StatelessWidget {
             ),
             SizedBox(
                 height: 175.0,
-                child: CarouselSlider.builder(
-                  options: CarouselOptions(
+                child: cs.CarouselSlider.builder(
+                  options: cs.CarouselOptions(
                       autoPlayCurve: Curves.easeOutQuart,
                       autoPlay: true,
                       viewportFraction: 1),

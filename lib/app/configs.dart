@@ -9,12 +9,15 @@ import 'icons.dart';
 
 //*Social Media Links
 mixin SocialLinks {
-  static const String linkedinUrl =
-      'https://www.linkedin.com/in/shashi-kumar-58ab1b1a4/';
+  static const String linkedinUrl = 'https://www.linkedin.com/in/mrwahga/';
   static const String mediumLink = 'https://medium.com/@ben75930';
-  static const String twitterLink = 'https://twitter.com/Shashi35744438';
-  static const String githubLink = 'https://github.com/shashiben';
+  static const String twitterLink = 'https://x.com/Razawahga';
+  static const String githubLink = 'https://github.com/RazaWahga';
   static const String facebookLink = 'https://www.facebook.com/shashiben7997';
+  static const String kMyGithubUrl = 'https://github.com/Razawahga';
+  static const String kMyTelegramUrl = 'https://telegram.me/mr';
+  static const String kMyInstagramUrl = 'https://wa.me/923448089100';
+  static const String kMyLinkedinUrl = 'https://www.linkedin.com/in/mrWahga';
   static const String instagramLink =
       'https://www.instagram.com/shashikumar7997/';
   static const String telegramLink = 'https://t.me/shashiben';
@@ -28,17 +31,18 @@ mixin SystemProperties {
 
 //*Education Details
 mixin EducationDetails {
-  static const String collegeName = 'Sri Chaitanya Jr College';
-  static const String collegeTimeline = '2015 - 2017';
-  static const String schoolName = 'Cattamanchi Ramalinga Reddy High School';
+  static const String collegeName = 'Islamia College Civil Lines Lahore';
+  static const String collegeTimeline = '2010 - 2012';
+  static const String schoolName = 'EVS';
 
   static const String schoolTimeline = '2014 - 2015';
-  static const String universityName = 'Sri Venkateswara University';
-  static const String universityTimeline = '2017 - 2021';
+  static const String universityName =
+      'Imperial College of Business Studies Lahore';
+  static const String universityTimeline = '2013 - 2017';
 
-  static const String universityStream = 'Computer Science and Engineering';
-  static const String schoolStream = 'SSC';
-  static const String collegeStream = 'Intermediate (MPC)';
+  static const String universityStream = 'BS Computer Science';
+  static const String schoolStream = 'Android Development Course';
+  static const String collegeStream = 'Intermediate Pre Eng.';
 
   static const double universityPercentage = 75.4;
   static const double schoolPercentage = 95.2;
@@ -66,8 +70,8 @@ mixin PersonalDetails {
         iconData: SkillDisplayIcons.databaseIcon)
   ];
   static const String resumeLink =
-      'https://drive.google.com/file/d/1zgGpQfz1sgvG-8eiCDXzmBIu59mJ7Jho/view?usp=sharing';
-  static const String whatsappLink = 'https://wa.me/7997217156';
+      'https://drive.google.com/file/d/1UnDYpcGgRRxAoWTdX6QIS53L9TwnufZk/view?usp=sharing';
+  static const String whatsappLink = 'https://wa.me/923448089100';
   static const List<Technologies> techList = [
     Technologies(icon: TechnologiesIcon.reactJsIcon, name: 'React JS'),
     Technologies(icon: TechnologiesIcon.javaIcon, name: 'Java'),
@@ -79,191 +83,175 @@ mixin PersonalDetails {
   static List<Project> projectsList = [
     Project(
         id: '0',
-        type: ['Website'],
-        title: 'Hostel Management',
-        githubLink: 'https://github.com/shashiben/Hostel-Management',
-        websiteLink: 'https://hostel-app-test.herokuapp.com/login',
+        type: ['Application', 'Website'],
+        title: 'Field Ops',
+        githubLink: '',
+        websiteLink: '',
         description:
-            'Created a hostel management web app to track students where they are, and download data of attendance for each day',
-        tools: ['Redux', 'Node Js', 'Express Js', 'Mongo DB', 'React Js']),
+            'Developed a comprehensive tablet-based mobile app for field technicians available on Android, iOS, and web. Features included work schedule tracking, route navigation with mapped directions, AI chatbot for real-time assistance, ticket resolution and note-taking (including voice input), truck inventory management, and performance analytics. Enhanced operational efficiency and technician productivity.',
+        tools: [
+          'Flutter',
+          'Dart',
+          'Firebase',
+          'Google Maps API',
+          'AI Integration'
+        ]),
     Project(
         id: '1',
-        type: ['Website'],
-        title: 'E Commerce',
-        githubLink: 'https://github.com/shashiben/MERN-ECommerce',
-        websiteLink: 'https://nsd-solutions.herokuapp.com/',
+        type: ['Application'],
+        title: 'Como School Link App',
+        githubLink: '',
+        websiteLink: '',
         description:
-            'An ECommerce application similar to amazon or flipkart where users can buy products,contains admin panel',
-        tools: ['Redux', 'Node Js', 'Express Js', 'Mongo DB', 'React Js']),
+            'Developed a mobile app for students to manage their academic journey. Features included course selection, viewing course plans and schedules, grade tracking, fee payments, digital certificate downloads, admin chat, and other student services. Streamlined academic management and enhanced student engagement.',
+        tools: [
+          'Flutter',
+          'Dart',
+          'Sockets',
+          'Stripe (Payment Gateway)',
+          'Chat'
+        ]),
     Project(
         id: '2',
         type: ['Application'],
-        title: 'Flutter Custom Graph',
-        githubLink: 'https://github.com/shashiben/flutter_custom_graph',
+        title: 'MoHRM App',
+        githubLink: '',
+        websiteLink: '',
         description:
-            'Created a flutter package for building customized and aesthetic graphs.Built with the help of custom graphs.',
-        tools: ['Flutter']),
+            'Streamlined employee management with attendance tracking, leave requests, performance monitoring, payroll management, and employee profiles.',
+        tools: ['Flutter', 'Dart', 'Biometrics', 'Location', 'Local IP']),
     Project(
         id: '3',
         type: ['Application'],
-        title: 'Face Mask Detection',
-        githubLink: 'https://github.com/shashiben/flutter-face-mask-detection',
+        title: 'Kyakhana',
+        githubLink: '',
+        websiteLink: '',
         description:
-            'Mobile Application to detect whether person wears a mask or not.Built with Flutter and tensorflow lite.',
-        tools: ['Flutter', 'Tflite', 'CNN', 'Python']),
+            'Mobile app to find restaurants offering discounts based on users’ bank cards, featuring location-based search and personalized discount recommendations.',
+        tools: [
+          'Flutter',
+          'Dart',
+          'Google Maps API',
+          'REST API',
+          'FCM',
+          'Google Pay',
+          'Google Ads'
+        ]),
     Project(
         id: '4',
-        type: ['Website'],
-        title: 'FReMP Stack',
-        githubLink: 'https://github.com/shashiben/FReMP-Stack',
+        type: ['Application'],
+        title: 'Remote Patient Devices (RPD)',
+        githubLink: '',
+        websiteLink: '',
         description:
-            'Created a simple application to show how to perform crud operations using flask,react and mongo db and includes how to search by name.',
-        tools: ['Flask', 'React', 'Mongo DB', 'Python']),
+            'Remote patient monitoring app syncing data from medical devices via Bluetooth, providing alerts, graphs, and reports for health analysis.',
+        tools: ['Android', 'Java', 'FCM', 'Firebase', 'Bluetooth']),
     Project(
         id: '5',
-        type: ['Opencv'],
-        title: 'Motion Detection Using OpenCv',
-        githubLink: 'https://github.com/shashiben/Motion-Detection-with-Opencv',
-        description:
-            'Detects motion of an object or a person and draws bounding box over it',
-        tools: ['Python', 'OpenCv']),
-    Project(
-        id: '6',
-        type: ['Website', 'Application'],
-        title: 'Alarm Managaer',
-        githubLink: 'https://github.com/shashiben/Flutter-Alarm',
-        description:
-            'An application to schedule alarms on multiple devices supports for both android and ios,built using mongo db and flutter.',
-        tools: ['Flutter', 'Mongo DB', 'Node Js', 'Express Js']),
-    Project(
-        id: '7',
-        type: ['Application', 'Website'],
-        title: 'Cache With Hive',
-        githubLink: 'https://github.com/shashiben/Flutter-anime',
-        description:
-            'Application which shows how to cache rest api data,so that user can view data even though he is offline.Presently supports for web, android and ios',
-        tools: ['Flutter', 'Hive']),
-    Project(
-        id: '8',
         type: ['Application'],
-        title: 'College Fest App',
-        playstoreLink:
-            'https://play.google.com/store/apps/details?id=com.cse.cynosure',
-        githubLink: 'https://github.com/shashiben/College-Fest-app',
+        title: 'Quiz Patente',
+        githubLink: '',
+        websiteLink: '',
         description:
-            'Created an app for college fest where users can register for events and get live notifications regarding events and has payment gateway integration.',
-        tools: ['Java', 'Firebase', 'Paytm']),
-    Project(
-        id: '9',
-        type: ['Website', 'Application'],
-        websiteLink: 'https://shashiben.github.io',
-        description:
-            'Created portfolio using flutter,Supports for mac os,windows,linux,web,ios,android',
-        githubLink: 'https://github.com/shashiben/portfolio',
-        title: 'Portfolio',
-        tools: ['Flutter']),
-    Project(
-        id: '10',
-        type: ['Backend'],
-        title: 'Node Mailer',
-        githubLink: 'https://github.com/shashiben/node-mailer',
-        description:
-            'Backend for sending mails.Used to add functionality of sending mail without opening any other applications',
-        tools: ['Node JS', 'Email JS', 'Express JS'])
+            'App for preparing for the Italian driving license exam with quizzes, exam simulation, multi-language support, offline functionality, and progress tracking.',
+        tools: ['Android', 'Java', 'FCM', 'Room'])
   ];
   static const List<String> skillsList = [
     'Flutter',
-    'MERN Stack',
-    'FReMP Stack',
+    'Dart',
+    'Riverpod',
+    'Provider',
     'Git',
     'Firebase',
-    'Java Developer',
-    'Open Cv',
-    'OOPS',
-    'C',
-    'Python',
-    'Flask',
-    'Problem Solving',
+    'Android',
+    'IOS',
+    'Java',
+    'Generative AI',
+    'Google Maps',
+    'Stripe',
+    'Native Bridging',
+    'Sockets',
+    'Rest Api',
+    'Hive',
+    'SQL Lite',
+    'Room',
+    'App Localization'
   ];
 
   static const List<ExperienceTimeline> experienceList = [
     ExperienceTimeline(
-        title: 'TopRecur',
-        position: 'Internship',
-        timePeriod: 'Jan 2021 - Feb 2021',
+        title: 'The Daily Technologies',
+        position: 'Jr. Android Developer',
+        timePeriod: '2018 - 2018',
         description: [
-          'Worked as an intern for mobile app developement and front end developer',
-          'Application is similar to Workflowy for note taking',
-          'Added export service of all the data present in the parent node',
-          'Added Functionality to customize text styling dynamically'
+          'As a Junior Android Developer, I built and maintained native Android apps using Java and Kotlin. I collaborated with senior developers to implement features, fix bugs, and optimize performance. This role helped me gain a solid foundation in Android development and teamwork.'
         ],
         tools: [
-          'Flutter',
-          'Html',
-          'Css',
-          'JS',
-          'React',
-          'Flask',
-          'Celery',
-          'Mongo DB'
-        ]),
-    ExperienceTimeline(
-        title: 'ITI Hindupur',
-        position: 'Freelancer',
-        timePeriod: 'Dec 2020 - Jan 2021',
-        description: [
-          'Developed UI for ITI Hindupur and developed mobile application',
-          'Designed Admin Panel to send notifications or add notes or create tests',
-          'Designed College Application to create quiz for different batches',
-          'Able to add or delete or update notes',
-          'Added Contact Support using Freshchat',
-          'Can check analysis of his previous test'
-        ],
-        tools: [
-          'Flutter',
+          'Android',
+          'Java',
+          'XML',
+          'Retrofit',
+          'Android Studio',
           'Firebase',
-          'FreshChat',
-          'Figma'
+          'Room',
         ]),
     ExperienceTimeline(
-        title: 'Tefso',
-        position: 'Mobile App Developer',
-        timePeriod: 'Aug 2020 - Sep 2021',
+        title: 'CT Products',
+        position: 'Android Developer',
+        timePeriod: '2018 - 2019',
         description: [
-          'Worked collaboratively with designer to bring mobile app to life',
-          'Developed UI for application similar to doubtnut',
-          'Created frontend application to check user profile and quiz',
-          'Added voice support for adding questions',
-          'Designed UI for asking doubts or to check others questions.',
+          'As an Android Developer, I developed and maintained high-quality Android applications using Java and Kotlin. I focused on implementing user-friendly interfaces, integrating APIs, and optimizing app performance. I worked closely with cross-functional teams to deliver reliable and efficient mobile solutions.'
+        ],
+        tools: [
+          'Android',
+          'Java',
+          'XML',
+          'Retrofit',
+          'Android Studio',
+          'Firebase',
+          'Room',
+        ]),
+    ExperienceTimeline(
+        title: 'i10Studio/VU 360 Solutions',
+        position: 'Mobile App Developer',
+        timePeriod: '2019 - 2025',
+        description: [
+          'As a Flutter Mobile App Developer, I built cross-platform applications for both Android and iOS using Flutter. I focused on creating scalable, performant, and visually appealing apps while collaborating with designers and backend teams. I integrated APIs, managed state efficiently, and ensured high-quality user experiences across devices.',
         ],
         tools: [
           'Flutter',
-          'Figma'
+          'Dart',
+          'Riverpod',
+          'Provider',
+          'Git',
+          'Firebase',
+          'Android',
+          'IOS',
+          'Generative AI',
+          'Google Maps',
+          'Stripe',
+          'Native Bridging',
+          'Sockets',
+          'Rest Api',
+          'Hive',
+          'Room',
         ]),
-    ExperienceTimeline(
-      tools: ['Firebase', 'DialogFlow', 'Agora', 'GCP', 'Node js', 'Mongo'],
-      timePeriod: 'May 2020 - July 2020',
-      title: 'Naaniz',
-      position: 'Developement Team Lead',
-      description: [
-        'Managing a team of 25 members, able to divide and assign works to them',
-        'Designed DB Schema and made the UI of the app responsive',
-        'Integrated Payment Gateway Integration (Razorpay)',
-        'Implemented Video Broadcasting feature,Chat bot,Voice Search'
-      ],
-    ),
   ];
-  static const String email = 'kumarshashi5294@gmail.com';
+  static const String email = 'raza.wahga@gmail.com';
   static List<SkillModel> featuredSkills = [
-    SkillModel(name: 'Mobile Application Developement', percent: 95),
-    SkillModel(name: 'Web Developer', percent: 90),
-    SkillModel(name: 'UI/UX Designer', percent: 84),
-    SkillModel(name: 'Backend Developer', percent: 89),
+    SkillModel(name: 'Mobile Application Development', percent: 95),
   ];
 
-  static const String userName = 'Shashi Kumar';
+  static const String userName = 'Muhammad Raza Wahga';
+  static const String mySelf =
+      'From 2019 to 2024, I worked as a Mobile App Developer, designing and delivering numerous scalable, user-friendly, and high-performance Flutter applications across various industries. I collaborated closely with cross-functional teams—including designers, backend developers, QA, and stakeholders—to integrate APIs, implement new features, and ensure the highest quality standards. My focus has been on building innovative solutions that enhance user experience while meeting business goals and technical requirements. Prior to this, I developed and maintained robust Android applications using Java, Kotlin, and the Android SDK. I applied modern design principles and best practices to optimize app performance, manage databases, and implement effective state management solutions. Throughout my career, I have demonstrated strong problem-solving skills, effective communication, and a commitment to staying updated with the latest mobile development trends and technologies to continuously deliver impactful results.';
   static const String shortIntro =
-      'I’m Shashi Kumar and I’m a full stack developer, and I specialize in building efficient Flutter Applications that just work across all platforms and browsers. I care deeply about building interfaces that are usable and pleasant for the most number of people possible.And my main motto is whenever building any application is to always build pixel perfect high performant applications that provide user with a rich experience.';
+      'I started my career as an Android developer, building native Android applications using Java. Later, I discovered Flutter, which allows creating modern, high-performance cross-platform apps for both Android and iOS. After gaining solid experience with Flutter, my previous company recognized my skills and promoted me to Lead Mobile App Developer. Since then, I have successfully delivered numerous applications across various business domains, including e-commerce, healthcare, and finance. I am passionate about leveraging the latest Flutter features and best practices to build scalable, maintainable, and user-friendly apps. Currently, my focus remains on developing innovative and efficient Flutter applications for both Android and iOS platforms.';
   static const String intro =
-      "I started my career into developement as android developer.First I built android applications in native android.Later I heared about flutter which helps in building cross platform applications.After gaining experience in flutter,I applied to internships,through which I was able to learn communication skills and code architectures.After that I worked as a freelancer and gained experience of how to build applications in production level.Presently I'm focusing on web developement.I learnt MERN Stack.And working projects on it.";
+      "I started my career into development as android developer.First I built android applications in native android using JAVA language.Later I heared about flutter which helps in building cross platform applications.After gaining experience in flutter,I applied to internships,through which I was able to learn communication skills and code architectures.After that I worked as a freelancer and gained experience of how to build applications in production level.Presently I'm focusing on web developement.I learnt MERN Stack.And working projects on it.";
 }
+
+const kGithubSvgPath = 'assets/icons/github.svg';
+const kLinkedinSvgPath = 'assets/icons/linkedin.svg';
+const kInstagramSvgPath = 'assets/icons/instagram.svg';
+const kTelegramSvgPath = 'assets/icons/telegram.svg';

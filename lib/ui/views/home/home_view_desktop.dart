@@ -1,4 +1,6 @@
 import 'package:flutter_neumorphic/flutter_neumorphic.dart';
+import 'package:flutter_svg/svg.dart';
+import 'package:url_launcher/url_launcher.dart';
 import '../../../app/configs.dart';
 import '../../../app/icons.dart';
 import '../../../core/utils/ScreenUiHelper.dart';
@@ -36,14 +38,12 @@ class HomeDesktopView extends StatelessWidget {
                     Column(
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: [
-                        Image.asset(
-                          'assets/images/sk_logo.png',
-                          width: 50,
-                          height: 50,
-                          color: uiHelpers!.textPrimaryColor,
+                        Text(
+                          "Hello,I'm",
+                          style: uiHelpers!.headline,
                         ),
                         Text(
-                          'Shashi Kumar',
+                          'Muhammad Raza Wahga',
                           style: uiHelpers!.title,
                         )
                       ],
@@ -84,49 +84,21 @@ class HomeDesktopView extends StatelessWidget {
                 Row(
                   mainAxisAlignment: MainAxisAlignment.spaceEvenly,
                   children: [
-                    Column(
-                      crossAxisAlignment: CrossAxisAlignment.start,
-                      children: model!.skills.keys
-                          .map((e) => Container(
-                                padding:
-                                    const EdgeInsets.symmetric(vertical: 8),
-                                width: uiHelpers!.width! * 0.28,
-                                child: Neumorphic(
-                                  padding: const EdgeInsets.symmetric(
-                                      horizontal: 15, vertical: 10),
-                                  style: NeumorphicStyle(
-                                      shape: NeumorphicShape.concave,
-                                      boxShape: NeumorphicBoxShape.roundRect(
-                                          BorderRadius.circular(12)),
-                                      depth: 8,
-                                      intensity: 0.6,
-                                      color: uiHelpers!.surfaceColor),
-                                  child: Row(
-                                    mainAxisSize: MainAxisSize.min,
-                                    children: [
-                                      Neumorphic(
-                                          style: NeumorphicStyle(
-                                            depth: NeumorphicTheme.embossDepth(
-                                                context),
-                                            boxShape: const NeumorphicBoxShape
-                                                .circle(),
-                                          ),
-                                          child: Image.asset(
-                                            model!.skills[e]!,
-                                            width: 40,
-                                            height: 40,
-                                          )),
-                                      const SizedBox(width: 10),
-                                      Text(
-                                        e,
-                                        style: uiHelpers!.title,
-                                      )
-                                    ],
-                                  ),
-                                ),
-                              ))
-                          .toList(),
-                    ),
+
+                        SizedBox.square(
+                          dimension: uiHelpers!.width! * 0.25,
+                          child: const PhysicalModel(
+                            shape: BoxShape.circle,
+                            color: Colors.white,
+                            elevation: 10,
+                            child: Padding(
+                              padding: EdgeInsets.all(8),
+                              child: CircleAvatar(
+                                foregroundImage: AssetImage('assets/images/d.jpg') ),
+                            ),
+                          ),
+                        ),
+
                     Column(
                       crossAxisAlignment: CrossAxisAlignment.start,
                       mainAxisAlignment: MainAxisAlignment.center,
@@ -137,7 +109,7 @@ class HomeDesktopView extends StatelessWidget {
                             PersonalDetails.shortIntro,
                             style: uiHelpers!.body!.copyWith(
                                 fontWeight: FontWeight.w400,
-                                height: 2,
+                                height: 1.2,
                                 color: uiHelpers!.textPrimaryColor),
                           ),
                         ),
@@ -150,18 +122,20 @@ class HomeDesktopView extends StatelessWidget {
                           onTap: () =>
                               model!.navigateToUrl(SocialLinks.githubLink),
                           child: Row(
+                            mainAxisAlignment: MainAxisAlignment.center,
                             children: [
-                              Icon(
-                                ContactIcons.githubIcon,
-                                color: uiHelpers!.textPrimaryColor,
+                              _CircularLinkButton(
+                                link: SocialLinks.kMyGithubUrl,
+                                svgPath: kGithubSvgPath,
                               ),
-                              const SizedBox(
-                                width: 6,
+                              _CircularLinkButton(
+                                link:SocialLinks.kMyLinkedinUrl,
+                                svgPath: kLinkedinSvgPath,
                               ),
-                              Text(
-                                'Github',
-                                style: uiHelpers!.buttonStyle,
-                              )
+                              _CircularLinkButton(
+                                link: SocialLinks.kMyInstagramUrl,
+                                svgPath: kInstagramSvgPath,
+                              ),
                             ],
                           ),
                         )
@@ -173,5 +147,47 @@ class HomeDesktopView extends StatelessWidget {
             ),
           ),
         ));
+  }
+}
+
+class _CircularLinkButton extends StatelessWidget {
+  const _CircularLinkButton({
+    required this.link,
+    required this.svgPath,
+  });
+
+  final String link;
+  final String svgPath;
+
+  @override
+  Widget build(BuildContext context) {
+    return ElevatedButton(
+      onPressed: () => launchUrlOnWebBrowser(link),
+      style: ElevatedButton.styleFrom(
+        shape: const CircleBorder(),
+        backgroundColor: Colors.black,
+        padding: const EdgeInsets.all(20),
+      ),
+      child: SvgPicture.asset(
+        svgPath,
+        height: 18,
+        width: 18,
+        colorFilter: const ColorFilter.mode(
+          Colors.white,
+          BlendMode.srcIn,
+        ),
+      ),
+    );
+  }
+}
+
+Future<void> launchUrlOnWebBrowser(String url) async {
+  try {
+    final parsedUrl = Uri.parse(url);
+    final result = await launchUrl(parsedUrl, mode: LaunchMode.externalApplication);
+    if (result) return;
+    debugPrint('Failed to open url: $url');
+  } catch (e) {
+    debugPrint('Something goes wrong when trying to open $url \nerror: $e');
   }
 }

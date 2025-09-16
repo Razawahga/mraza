@@ -66,8 +66,8 @@ class ExperienceDesktopView extends HookWidget {
       BuildContext context, ScrollController _scrollController) {
     return ExperienceTree(
       headTitle:
-          '${DateTimeUtils().monthsList[DateTime.now().month]} - ${DateTime.now().year}',
-      tailTitle: 'May - 2020',
+          '2025',
+      tailTitle: '2019',
       experienceData: PersonalDetails.experienceList,
       scrollController: _scrollController,
       widthOfTree: assignWidth(context: context, fraction: 0.62),

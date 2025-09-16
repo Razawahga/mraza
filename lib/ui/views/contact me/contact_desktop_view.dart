@@ -180,7 +180,7 @@ class ContactDesktopView extends StatelessWidget {
                                                     : uiHelpers!
                                                         .textPrimaryColor,
                                               ),
-                                              hintText: 'Luffy San',
+                                              hintText: 'Raza',
                                               hintStyle: TextStyle(
                                                   color: uiHelpers!
                                                       .textSecondaryColor),

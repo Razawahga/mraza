@@ -24,7 +24,7 @@ class ProjectWidget extends StatelessWidget {
       delay: index * 0.2 + 1,
       child: TranslateOnHover(
         child: Container(
-          height: 250,
+          height: 356,
           margin: EdgeInsets.only(
               bottom: 15, right: uiHelpers.width! > 768 ? 15 : 0),
           child: Neumorphic(

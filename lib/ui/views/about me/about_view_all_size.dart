@@ -28,7 +28,7 @@ class AboutViewResponsive extends StatelessWidget {
               Padding(
                 padding: const EdgeInsets.all(8.0),
                 child: Text(
-                  'Wow, a whole page about my journey!',
+                  'My journey!',
                   style: uiHelpers!.headline,
                 ),
               ),
@@ -52,7 +52,7 @@ class AboutViewResponsive extends StatelessWidget {
                           ),
                         ),
                         uiHelpers!.verticalSpaceLow,
-                        Text(PersonalDetails.intro,
+                        Text(PersonalDetails.mySelf,
                             style: uiHelpers!.body!.copyWith(
                                 color: uiHelpers!.textSecondaryColor)),
                         uiHelpers!.verticalSpaceMedium,
@@ -70,19 +70,7 @@ class AboutViewResponsive extends StatelessWidget {
                         uiHelpers!.verticalSpaceLow,
                         const SkillWidget(),
                         uiHelpers!.verticalSpaceMedium,
-                        Text(
-                          'Featured Skills',
-                          style: uiHelpers!.title!.copyWith(fontSize: 24),
-                        ),
-                        SizedBox(
-                          width: 75,
-                          child: DividerWidget(
-                            width: 75,
-                            dividerColor: uiHelpers!.primaryColor,
-                          ),
-                        ),
-                        uiHelpers!.verticalSpaceLow,
-                        const FeaturedSkillWidget(),
+
                       ],
                     ),
                     sizes: 'col-12 col-md-6 col-sm-12',
@@ -113,23 +101,26 @@ class AboutViewResponsive extends StatelessWidget {
                             lineGap: 0,
                             children: const [
                               EducationDetailsTimelineWidget(
+                                  name: EducationDetails.schoolName,
+                                  stream: EducationDetails.schoolStream,
+                                  year: EducationDetails.schoolTimeline,
+                                  percentage:
+                                  EducationDetails.schoolPercentage),
+
+                              EducationDetailsTimelineWidget(
                                   name: EducationDetails.universityName,
                                   stream: EducationDetails.universityStream,
                                   year: EducationDetails.universityTimeline,
                                   percentage:
                                       EducationDetails.universityPercentage),
+
                               EducationDetailsTimelineWidget(
                                   name: EducationDetails.collegeName,
                                   stream: EducationDetails.collegeStream,
                                   year: EducationDetails.collegeTimeline,
                                   percentage:
                                       EducationDetails.collegePercentage),
-                              EducationDetailsTimelineWidget(
-                                  name: EducationDetails.schoolName,
-                                  stream: EducationDetails.schoolStream,
-                                  year: EducationDetails.schoolTimeline,
-                                  percentage:
-                                      EducationDetails.schoolPercentage),
+
                             ])
                       ],
                     ),

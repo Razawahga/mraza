@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:flutter_icons/flutter_icons.dart';
+import 'package:flutter_icons_plus/flutter_icons_plus.dart';
 import 'package:responsive_builder/responsive_builder.dart';
 
 import '../../app/configs.dart';
@@ -25,7 +25,7 @@ class SkillWidget extends StatelessWidget {
             mainAxisSize: MainAxisSize.min,
             children: [
               Icon(
-                FlutterIcons.play_mco,
+                Icons.play_arrow,
                 color: uiHelper.primaryColor,
                 size: 20,
               ),
@@ -58,7 +58,7 @@ class SkillWidget extends StatelessWidget {
             mainAxisSize: MainAxisSize.min,
             children: [
               Icon(
-                FlutterIcons.play_mco,
+                FlutterIcons.playMco,
                 color: uiHelper.primaryColor,
                 size: 20,
               ),
@@ -91,7 +91,7 @@ class SkillWidget extends StatelessWidget {
             mainAxisSize: MainAxisSize.min,
             children: [
               Icon(
-                FlutterIcons.play_mco,
+                Icons.play_arrow,
                 color: uiHelper.primaryColor,
                 size: 20,
               ),
